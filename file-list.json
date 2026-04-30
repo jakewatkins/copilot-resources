@@ -6,5 +6,13 @@
     {
         "SourcePath" : ".gitignore",
         "DestinationPath" : ".gitignore"
+    },
+    {
+        "SourcePath" : "karpathy.md",
+        "DestinationPath" : "CLAUDE.md"
+    },
+    {
+        "SourcePath" : "karpathy.md",
+        "DestinationPath" : ".github/copilot-instructions.md"
     }
 ]
