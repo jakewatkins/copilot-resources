@@ -14,5 +14,13 @@
     {
         "SourcePath" : "karpathy.md",
         "DestinationPath" : ".github/copilot-instructions.md"
+    },
+    {
+        "SourcePath" : "Directory.Build.props",
+        "DestinationPath" : "Directory.Build.props"
+    },
+    {
+        "SourcePath" : "analyzers.globalconfig",
+        "DestinationPath" : "analyzers.globalconfig"
     }
 ]

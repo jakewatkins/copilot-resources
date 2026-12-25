@@ -1,3 +1,4 @@
+
 Release.txt
 appsettings.local.json
 appsettings.development.json
@@ -6,6 +7,7 @@ localqa.settings.json
 local.appsettings.json
 backend.tfs
 
+.env
 .DS_Store
 .vs/
 .vscode/
