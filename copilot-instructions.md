@@ -69,3 +69,9 @@
 - Demonstrate deployment to Azure App Service, Azure Container Apps, or other hosting options.
 - Show how to implement health checks and readiness probes.
 - Explain environment-specific configurations for different deployment stages.
+## Context Pack
+
+- If `CONTEXT.md` exists at the repo root, read it before exploring the codebase.
+- It contains a current architecture brief, repo map, current state, and gotchas, regenerated nightly by an automated process.
+- Prefer it over re-deriving context from source; save your context window for the actual task.
+- If `CONTEXT.md` is missing or clearly stale, mention it and continue exploring manually.

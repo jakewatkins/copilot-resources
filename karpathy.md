@@ -63,3 +63,11 @@ Strong success criteria let you loop independently. Weak criteria ("make it work
 ---
 
 **These guidelines are working if:** fewer unnecessary changes in diffs, fewer rewrites due to overcomplication, and clarifying questions come before implementation rather than after mistakes.
+
+## Context Pack
+
+If `CONTEXT.md` exists at the repo root, read it BEFORE exploring the codebase.
+It contains a current architecture brief, repo map, current state, and gotchas,
+regenerated nightly by an automated process. Prefer it over re-deriving context
+from source — it exists to save your context window for the actual task.
+If `CONTEXT.md` is missing or clearly stale, say so and continue exploring manually.

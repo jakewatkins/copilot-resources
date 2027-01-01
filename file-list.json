@@ -16,6 +16,10 @@
         "DestinationPath" : ".github/copilot-instructions.md"
     },
     {
+        "SourcePath" : "context-template.md",
+        "DestinationPath" : "CONTEXT.md"
+    },
+    {
         "SourcePath" : "Directory.Build.props",
         "DestinationPath" : "Directory.Build.props"
     },
